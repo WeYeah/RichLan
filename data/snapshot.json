@@ -1,39 +1,31 @@
 {
-  "updated": "2026-11-27 17:34",
-  "updated_date": "2026-11-27",
+  "updated": "2026-11-30 20:26",
+  "updated_date": "2026-11-30",
   "note": "由 GitHub Actions 每日自动更新",
   "stocks": {
     "yk": {
       "name": "英维克",
       "code": "002837",
       "quote": {
-        "price": 33.64,
-        "prev": 30.58,
-        "open": 30.7,
-        "change": 3.06,
-        "pct": 10.01,
-        "high": 33.64,
-        "low": 30.64,
-        "vol": 459486.0,
-        "amount": 14.9912,
-        "turn": 4.05,
-        "pe": 87.58,
-        "pb": 11.32,
-        "mktcap": 430.46,
-        "floatcap": 382.05,
-        "up_limit": 33.64,
-        "dn_limit": 27.52,
-        "ratio": 1.4
+        "price": 37.0,
+        "prev": 33.64,
+        "open": 35.5,
+        "change": 3.36,
+        "pct": 9.99,
+        "high": 37.0,
+        "low": 35.05,
+        "vol": 614060.0,
+        "amount": 22.3167,
+        "turn": 5.41,
+        "pe": 96.33,
+        "pb": 12.45,
+        "mktcap": 473.45,
+        "floatcap": 420.21,
+        "up_limit": 37.0,
+        "dn_limit": 30.28,
+        "ratio": 1.69
       },
       "kline": [
-        [
-          "2026-07-17",
-          68.4,
-          61.57,
-          68.85,
-          61.2,
-          524069.0
-        ],
         [
           "2026-07-20",
           62.8,
@@ -745,67 +737,67 @@
           33.64,
           30.64,
           459486.0
+        ],
+        [
+          "2026-11-30",
+          35.5,
+          37.0,
+          37.0,
+          35.05,
+          614060.0
         ]
       ],
       "confidence": {
-        "score": 34,
+        "score": 55,
         "factors": {
           "momentum": {
             "label": "近20日动量",
-            "score": 6,
-            "value": -11.0
+            "score": 10,
+            "value": -3.6
           },
           "ma": {
             "label": "均线结构",
-            "score": 0,
-            "value": "跌破MA20"
+            "score": 13,
+            "value": "站上MA20"
           },
           "volume": {
             "label": "量能活跃",
-            "score": 18,
-            "value": 4.0
+            "score": 22,
+            "value": 5.4
           },
           "valuation": {
             "label": "估值安全",
             "score": 10,
-            "value": 87.6
+            "value": 96.3
           }
         },
-        "trend": "flat",
-        "level": "中性偏弱"
+        "trend": "up",
+        "level": "中性偏多"
       }
     },
     "fl": {
       "name": "飞龙股份",
       "code": "002536",
       "quote": {
-        "price": 24.42,
-        "prev": 22.2,
-        "open": 22.33,
-        "change": 2.22,
-        "pct": 10.0,
-        "high": 24.42,
-        "low": 22.25,
-        "vol": 358929.0,
-        "amount": 8.4815,
-        "turn": 6.58,
-        "pe": 102.65,
-        "pb": 4.2,
-        "mktcap": 140.36,
-        "floatcap": 133.17,
-        "up_limit": 24.42,
-        "dn_limit": 19.98,
-        "ratio": 1.05
+        "price": 26.86,
+        "prev": 24.42,
+        "open": 26.35,
+        "change": 2.44,
+        "pct": 9.99,
+        "high": 26.86,
+        "low": 26.06,
+        "vol": 388653.0,
+        "amount": 10.3837,
+        "turn": 7.13,
+        "pe": 112.91,
+        "pb": 4.62,
+        "mktcap": 154.39,
+        "floatcap": 146.47,
+        "up_limit": 26.86,
+        "dn_limit": 21.98,
+        "ratio": 1.09
       },
       "kline": [
-        [
-          "2026-07-17",
-          54.14,
-          49.21,
-          56.6,
-          49.21,
-          547223.0
-        ],
         [
           "2026-07-20",
           49.0,
@@ -1517,34 +1509,42 @@
           24.42,
           22.25,
           358929.0
+        ],
+        [
+          "2026-11-30",
+          26.35,
+          26.86,
+          26.86,
+          26.06,
+          388653.0
         ]
       ],
       "confidence": {
-        "score": 34,
+        "score": 51,
         "factors": {
           "momentum": {
             "label": "近20日动量",
-            "score": 2,
-            "value": -22.5
+            "score": 6,
+            "value": -11.5
           },
           "ma": {
             "label": "均线结构",
-            "score": 0,
-            "value": "跌破MA20"
+            "score": 13,
+            "value": "站上MA20"
           },
           "volume": {
             "label": "量能活跃",
             "score": 22,
-            "value": 6.6
+            "value": 7.1
           },
           "valuation": {
             "label": "估值安全",
             "score": 10,
-            "value": 102.7
+            "value": 112.9
           }
         },
-        "trend": "flat",
-        "level": "中性偏弱"
+        "trend": "up",
+        "level": "中性"
       }
     }
   }
