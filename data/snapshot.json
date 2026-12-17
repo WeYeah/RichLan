@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-16 18:11",
-  "updated_date": "2026-12-16",
+  "updated": "2026-12-17 14:30",
+  "updated_date": "2026-12-17",
   "note": "由 GitHub Actions 每日自动更新",
   "stocks": {
     "yk": {
       "name": "英维克",
       "code": "002837",
       "quote": {
-        "price": 34.94,
-        "prev": 34.68,
-        "open": 34.3,
-        "change": 0.26,
-        "pct": 0.75,
-        "high": 35.55,
-        "low": 33.87,
-        "vol": 222823.0,
-        "amount": 7.7551,
-        "turn": 1.96,
-        "pe": 90.96,
-        "pb": 11.76,
-        "mktcap": 447.09,
-        "floatcap": 396.82,
-        "up_limit": 38.15,
-        "dn_limit": 31.21,
-        "ratio": 0.92
+        "price": 35.43,
+        "prev": 34.94,
+        "open": 35.18,
+        "change": 0.49,
+        "pct": 1.4,
+        "high": 35.91,
+        "low": 34.82,
+        "vol": 308073.0,
+        "amount": 10.9017,
+        "turn": 2.71,
+        "pe": 92.24,
+        "pb": 11.92,
+        "mktcap": 453.36,
+        "floatcap": 402.38,
+        "up_limit": 38.43,
+        "dn_limit": 31.45,
+        "ratio": 1.28
       },
       "kline": [
         [
@@ -745,57 +745,65 @@
           35.55,
           33.87,
           222823.0
+        ],
+        [
+          "2026-12-17",
+          35.18,
+          35.43,
+          35.91,
+          34.82,
+          308073.0
         ]
       ],
       "confidence": {
-        "score": 42,
+        "score": 52,
         "factors": {
           "momentum": {
             "label": "近20日动量",
-            "score": 10,
-            "value": -1.4
+            "score": 15,
+            "value": 2.3
           },
           "ma": {
             "label": "均线结构",
-            "score": 12,
-            "value": "跌破MA20"
+            "score": 13,
+            "value": "站上MA20"
           },
           "volume": {
             "label": "量能活跃",
-            "score": 10,
-            "value": 2.0
+            "score": 14,
+            "value": 2.7
           },
           "valuation": {
             "label": "估值安全",
             "score": 10,
-            "value": 91.0
+            "value": 92.2
           }
         },
         "trend": "up",
-        "level": "中性偏弱"
+        "level": "中性"
       }
     },
     "fl": {
       "name": "飞龙股份",
       "code": "002536",
       "quote": {
-        "price": 26.61,
-        "prev": 26.57,
-        "open": 26.26,
-        "change": 0.04,
-        "pct": 0.15,
-        "high": 27.15,
-        "low": 25.93,
-        "vol": 201865.0,
-        "amount": 5.3521,
-        "turn": 3.7,
-        "pe": 111.85,
-        "pb": 4.58,
-        "mktcap": 152.95,
-        "floatcap": 145.11,
-        "up_limit": 29.23,
-        "dn_limit": 23.91,
-        "ratio": 0.78
+        "price": 27.17,
+        "prev": 26.61,
+        "open": 26.91,
+        "change": 0.56,
+        "pct": 2.1,
+        "high": 27.43,
+        "low": 26.58,
+        "vol": 287666.0,
+        "amount": 7.7787,
+        "turn": 5.28,
+        "pe": 114.21,
+        "pb": 4.67,
+        "mktcap": 156.17,
+        "floatcap": 148.16,
+        "up_limit": 29.27,
+        "dn_limit": 23.95,
+        "ratio": 1.15
       },
       "kline": [
         [
@@ -1517,15 +1525,23 @@
           27.15,
           25.93,
           201865.0
+        ],
+        [
+          "2026-12-17",
+          26.91,
+          27.17,
+          27.43,
+          26.58,
+          287666.0
         ]
       ],
       "confidence": {
-        "score": 72,
+        "score": 76,
         "factors": {
           "momentum": {
             "label": "近20日动量",
             "score": 19,
-            "value": 6.5
+            "value": 11.6
           },
           "ma": {
             "label": "均线结构",
@@ -1534,13 +1550,13 @@
           },
           "volume": {
             "label": "量能活跃",
-            "score": 18,
-            "value": 3.7
+            "score": 22,
+            "value": 5.3
           },
           "valuation": {
             "label": "估值安全",
             "score": 10,
-            "value": 111.8
+            "value": 114.2
           }
         },
         "trend": "up",
