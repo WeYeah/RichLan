@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-28 18:00",
-  "updated_date": "2026-12-28",
+  "updated": "2026-12-29 15:53",
+  "updated_date": "2026-12-29",
   "note": "由 GitHub Actions 每日自动更新",
   "stocks": {
     "yk": {
       "name": "英维克",
       "code": "002837",
       "quote": {
-        "price": 29.87,
-        "prev": 30.05,
-        "open": 30.02,
-        "change": -0.18,
-        "pct": -0.6,
-        "high": 30.65,
-        "low": 29.6,
-        "vol": 199012.0,
-        "amount": 5.9749,
-        "turn": 1.75,
-        "pe": 77.76,
-        "pb": 10.05,
-        "mktcap": 382.22,
-        "floatcap": 339.24,
-        "up_limit": 33.06,
-        "dn_limit": 27.05,
-        "ratio": 0.91
+        "price": 30.22,
+        "prev": 29.87,
+        "open": 29.91,
+        "change": 0.35,
+        "pct": 1.17,
+        "high": 30.69,
+        "low": 29.85,
+        "vol": 168399.0,
+        "amount": 5.0878,
+        "turn": 1.48,
+        "pe": 78.68,
+        "pb": 10.17,
+        "mktcap": 386.7,
+        "floatcap": 343.21,
+        "up_limit": 32.86,
+        "dn_limit": 26.88,
+        "ratio": 0.78
       },
       "kline": [
         [
@@ -745,6 +745,14 @@
           30.65,
           29.6,
           199012.0
+        ],
+        [
+          "2026-12-29",
+          29.91,
+          30.22,
+          30.69,
+          29.85,
+          168399.0
         ]
       ],
       "confidence": {
@@ -753,7 +761,7 @@
           "momentum": {
             "label": "近20日动量",
             "score": 2,
-            "value": -19.3
+            "value": -19.5
           },
           "ma": {
             "label": "均线结构",
@@ -763,15 +771,15 @@
           "volume": {
             "label": "量能活跃",
             "score": 10,
-            "value": 1.8
+            "value": 1.5
           },
           "valuation": {
             "label": "估值安全",
             "score": 15,
-            "value": 77.8
+            "value": 78.7
           }
         },
-        "trend": "down",
+        "trend": "flat",
         "level": "偏弱"
       }
     },
@@ -779,23 +787,23 @@
       "name": "飞龙股份",
       "code": "002536",
       "quote": {
-        "price": 22.91,
-        "prev": 22.66,
-        "open": 22.52,
-        "change": 0.25,
-        "pct": 1.1,
-        "high": 23.3,
-        "low": 22.0,
-        "vol": 234349.0,
-        "amount": 5.342,
-        "turn": 4.3,
-        "pe": 96.3,
-        "pb": 3.94,
-        "mktcap": 131.68,
-        "floatcap": 124.93,
-        "up_limit": 24.93,
-        "dn_limit": 20.39,
-        "ratio": 0.93
+        "price": 22.94,
+        "prev": 22.91,
+        "open": 22.94,
+        "change": 0.03,
+        "pct": 0.13,
+        "high": 23.55,
+        "low": 22.72,
+        "vol": 174930.0,
+        "amount": 4.0366,
+        "turn": 3.21,
+        "pe": 96.43,
+        "pb": 3.95,
+        "mktcap": 131.86,
+        "floatcap": 125.1,
+        "up_limit": 25.2,
+        "dn_limit": 20.62,
+        "ratio": 0.68
       },
       "kline": [
         [
@@ -1517,15 +1525,23 @@
           23.3,
           22.0,
           234349.0
+        ],
+        [
+          "2026-12-29",
+          22.94,
+          22.94,
+          23.55,
+          22.72,
+          174930.0
         ]
       ],
       "confidence": {
-        "score": 34,
+        "score": 30,
         "factors": {
           "momentum": {
             "label": "近20日动量",
-            "score": 6,
-            "value": -14.7
+            "score": 2,
+            "value": -18.9
           },
           "ma": {
             "label": "均线结构",
@@ -1535,12 +1551,12 @@
           "volume": {
             "label": "量能活跃",
             "score": 18,
-            "value": 4.3
+            "value": 3.2
           },
           "valuation": {
             "label": "估值安全",
             "score": 10,
-            "value": 96.3
+            "value": 96.4
           }
         },
         "trend": "down",
